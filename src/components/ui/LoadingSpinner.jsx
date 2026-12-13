@@ -1,0 +1,20 @@
+const LoadingSpinner = ({ size = 'medium', text = 'Loading...' }) => {
+  const sizeClasses = {
+    small: 'spinner-small',
+    medium: 'spinner-medium',
+    large: 'spinner-large',
+  };
+  
+  return (
+    <div className="loading-spinner">
+      <div className={`spinner ${sizeClasses[size]}`}>
+        <div className="spinner-circle"></div>
+        <div className="spinner-circle"></div>
+        <div className="spinner-circle"></div>
+      </div>
+      <p className="loading-text">{text}</p>
+    </div>
+  );
+};
+
+export default LoadingSpinner;
